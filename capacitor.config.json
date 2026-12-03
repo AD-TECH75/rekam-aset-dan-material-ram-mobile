@@ -1,6 +1,6 @@
 {
   "appId": "com.lab.ram",
-  "appName": "RAM",
+  "appName": "ram-mobile",
   "webDir": "www",
   "server": {
     "url": "https://rekam-aset-dan-material.vercel.app/",
